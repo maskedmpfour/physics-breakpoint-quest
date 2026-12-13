@@ -1,0 +1,11 @@
+PHYSICS: BREAKPOINT
+Unity 6.0 / Android ARM64 / OpenXR source project
+
+Main runtime scripts:
+- Assets/Scripts/BreakpointGame.cs: procedural arena, HMD/controllers, locomotion, primitive-built world
+- Assets/Scripts/PhysicalHand.cs: spring-driven collision hands and fixed-joint grabbing
+- Assets/Scripts/GunWeapon.cs: grabbable pistol, recoil, hitscan, magazine/reload
+- Assets/Scripts/NpcController.cs: physical ragdoll and enemy behavior
+- Assets/Scripts/BreakableStructure.cs: capped destruction chunks and reset loop
+- Assets/Scripts/BloodDecalPool.cs: bounded procedural decal pool
+- Assets/Editor/QuestBuildSetup.cs: scene creation and APK build menu
